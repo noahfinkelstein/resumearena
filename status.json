@@ -38,12 +38,12 @@
   },
   "last_deploy_requested_at": "2026-12-01T04:33:33Z",
   "last_rerank": {
-    "at": "2026-12-01T08:19:05Z",
+    "at": "2026-12-01T08:38:00Z",
     "changed": false,
     "duration_s": 0,
     "matches": 0,
     "placements_completed": 0,
-    "run_id": 46605780335,
+    "run_id": 46608686988,
     "state": "ok",
     "trigger": "schedule",
     "waves": 0
@@ -95,7 +95,7 @@
     "placement": 0
   },
   "schema": 1,
-  "updated_at": "2026-12-01T08:19:06Z",
+  "updated_at": "2026-12-01T08:38:01Z",
   "versions": {
     "analyst_prompt": "analyst.v1+6dbc77ff",
     "engine": "0.1.0",
